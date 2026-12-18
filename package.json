@@ -1,0 +1,25 @@
+{
+  "name": "samarkand-codemirror-theme",
+  "version": "0.1.0",
+  "description": "A port of the Samarkand VS Code color theme for the CodeMirror editor.",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "codemirror",
+    "editor",
+    "samarkand",
+    "theme",
+    "night",
+    "day"
+  ],
+  "author": "Pierre-Alain Castella",
+  "license": "MIT",
+  "dependencies": {
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.3",
+    "@lezer/highlight": "^1.2.5"
+  }
+}
